@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ | Sneha Beauty Center & Academy</title>
+  <meta name="description" content="5.0-star rated ladies & kids beauty salon, bridal makeup studio, saree pre-pleating service in Kuknoor, and 3-month beautician academy in Koppal, Karnataka." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plum: '#4A1936',
+            plumDark: '#310F23',
+            plumSoft: '#6A274E',
+            roseGold: '#C98A7B',
+            roseDeep: '#B76E79',
+            blushCream: '#FFF9F6',
+            blushBorder: '#F0DDD5',
+            charcoal: '#2A1C24',
+            goldAccent: '#D8B36A',
+            waGreen: '#25D366',
+            waGreenDark: '#1EB857',
+          },
+          fontFamily: {
+            kannada: ['"Noto Sans Kannada"', 'sans-serif'],
+            display: ['"Playfair Display"', '"Noto Sans Kannada"', 'serif'],
+            sans: ['"Noto Sans Kannada"', '"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Noto Sans Kannada', 'Inter', sans-serif;
+      background-color: #FFF9F6;
+      color: #2A1C24;
+    }
+    .font-display {
+      font-family: 'Playfair Display', 'Noto Sans Kannada', serif;
+    }
+    .hero-bg {
+      background: linear-gradient(135deg, #4A1936 0%, #5F2145 55%, #843B55 100%);
+    }
+    .academy-bg {
+      background: linear-gradient(135deg, #310F23 0%, #4A1936 55%, #6B2A47 100%);
+    }
+    .fallback-grad-1 { background: linear-gradient(145deg, #F6E2DA 0%, #C98A7B 100%); }
+    .fallback-grad-2 { background: linear-gradient(145deg, #F0D5DC 0%, #B76E79 100%); }
+    .fallback-grad-3 { background: linear-gradient(145deg, #F3E5CA 0%, #C98A7B 100%); }
+    .fallback-grad-4 { background: linear-gradient(145deg, #EAD8DE 0%, #7C3D56 100%); }
+    .fallback-grad-5 { background: linear-gradient(145deg, #5F2145 0%, #B76E79 100%); }
+
+    @keyframes subtleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+    .wa-float {
+      animation: subtleFloat 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blushBorder selection:text-plum">
+
+  <!-- 1. Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-blushBorder shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-4">
+      <!-- Salon Brand -->
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 group">
+        <div class="w-10 h-10 rounded-full bg-plum text-goldAccent flex items-center justify-center shrink-0 shadow-md">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.4 3.1 4.8 5.5 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 8.5 9.6 6.1 12 3z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 12v9"/>
+          </svg>
+        </div>
+        <div class="truncate">
+          <p class="font-bold text-plum text-sm sm:text-base leading-tight truncate" data-i18n="brandName">ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್</p>
+          <p class="text-[11px] sm:text-xs text-roseDeep font-medium truncate" data-i18n="brandTag">ಮತ್ತು ಅಕಾಡೆಮಿ • ಕುಕನೂರು & ಕೊಪ್ಪಳ</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-charcoal/80">
+        <a href="#services" class="hover:text-plum transition" data-i18n="navServices">ಸೇವೆಗಳು</a>
+        <a href="#academy" class="hover:text-plum transition" data-i18n="navAcademy">ಅಕಾಡೆಮಿ</a>
+        <a href="#gallery" class="hover:text-plum transition" data-i18n="navGallery">ಗ್ಯಾಲರಿ</a>
+        <a href="#contact" class="hover:text-plum transition" data-i18n="navContact">ಸಂಪರ್ಕ</a>
+      </nav>
+
+      <!-- Actions: Quick WhatsApp + Language Toggle -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a id="header-wa-btn" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-1.5 bg-waGreen hover:bg-waGreenDark text-white font-bold px-3.5 py-2 rounded-full text-xs shadow transition">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+          </svg>
+          <span data-i18n="headerWa">WhatsApp</span>
+        </a>
+
+        <!-- Clean Pill Toggle -->
+        <div class="flex items-center bg-blushCream border border-blushBorder rounded-full p-1" role="group" aria-label="Language toggle">
+          <button id="toggle-kn" onclick="setLanguage('kn')"
+                  class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-plum text-white shadow">
+            ಕನ್ನಡ
+          </button>
+          <button id="toggle-en" onclick="setLanguage('en')"
+                  class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all text-plum hover:bg-white">
+            EN
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section id="top" class="hero-bg text-white relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-roseGold/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-goldAccent/15 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur border border-white/25 rounded-full px-4 py-1.5 mb-5">
+            <span class="text-goldAccent text-sm tracking-tight">★ 5.0</span>
+            <span class="text-white/95 text-xs sm:text-sm font-semibold" data-i18n="heroRating">Google ರೇಟಿಂಗ್ (16 ವಿಮರ್ಶೆಗಳು)</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-bold leading-snug mb-4" data-i18n="heroTitle">
+            ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ
+          </h1>
+
+          <p class="text-blushBorder text-base sm:text-xl font-medium mb-3" data-i18n="heroSubtitle">
+            ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಸೌಂದರ್ಯ ಸಲೂನ್ • ವಧುವಿನ ಮೇಕಪ್ • ಸೀರೆ ಪ್ರೀ-ಪ್ಲೀಟಿಂಗ್
+          </p>
+
+          <p class="text-white/85 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8" data-i18n="heroDesc">
+            ಕುಕನೂರಿನ ಸಂಜಯ ನಗರದಲ್ಲಿ ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ ಸೌಂದರ್ಯ ಕೇಂದ್ರ. ವಧುವಿನ ವಿಶೇಷ ಮೇಕಪ್, ಸಾಂಪ್ರದಾಯಿಕ ಹೂವಿನ ಜಡೆ, ಮಕ್ಕಳ ಹೇರ್‌ಕಟ್ ಮತ್ತು ಕೊಪ್ಪಳದಲ್ಲಿ 3 ತಿಂಗಳ ಪ್ರಮಾಣೀಕೃತ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
+            <a id="hero-wa-btn" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 bg-waGreen hover:bg-waGreenDark text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 active:scale-95 text-sm sm:text-base">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+              </svg>
+              <span data-i18n="heroPrimaryCta">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</span>
+            </a>
+
+            <a href="#services"
+               class="inline-flex items-center justify-center gap-2 bg-white text-plum hover:bg-blushCream font-bold px-6 py-3.5 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 active:scale-95 text-sm sm:text-base">
+              <span data-i18n="heroSecondaryCta">ಸೇವೆಗಳನ್ನು ನೋಡಿ</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/95 text-charcoal rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/60">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-xs font-bold uppercase tracking-wider bg-blushCream border border-blushBorder text-plum px-3 py-1 rounded-full" data-i18n="cardPill">
+                ನಮ್ಮ ವಿಶೇಷತೆಗಳು
+              </span>
+              <span class="text-xs font-semibold text-emerald-700 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span data-i18n="cardOpen">ಬೆ. 10:00 ರಿಂದ</span>
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-3.5">
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-blushCream border border-blushBorder/60">
+                <div class="w-11 h-11 rounded-xl bg-plum text-goldAccent flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm sm:text-base text-plum" data-i18n="hl1Title">10+ ವರ್ಷಗಳ ಅನುಭವ</h3>
+                  <p class="text-xs text-charcoal/70" data-i18n="hl1Sub">ವೃತ್ತಿಪರ & ನುರಿತ ಬ್ಯೂಟಿಷಿಯನ್</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-blushCream border border-blushBorder/60">
+                <div class="w-11 h-11 rounded-xl bg-plum text-goldAccent flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm sm:text-base text-plum" data-i18n="hl2Title">ಮಹಿಳೆಯರು & ಮಕ್ಕಳಿಗಾಗಿ</h3>
+                  <p class="text-xs text-charcoal/70" data-i18n="hl2Sub">ಆರಾಮದಾಯಕ ಮತ್ತು ಸುರಕ್ಷಿತ ವಾತಾವರಣ</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-blushCream border border-blushBorder/60">
+                <div class="w-11 h-11 rounded-xl bg-plum text-goldAccent flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm sm:text-base text-plum" data-i18n="hl3Title">ವಧುವಿನ & ಹೂವಿನ ಹೇರ್‌ಸ್ಟೈಲ್</h3>
+                  <p class="text-xs text-charcoal/70" data-i18n="hl3Sub">ಸಾಂಪ್ರದಾಯಿಕ ಜಡೆ & ಬ್ರೈಡಲ್ ಮೇಕಪ್</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-blushCream border border-blushBorder/60">
+                <div class="w-11 h-11 rounded-xl bg-plum text-goldAccent flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm sm:text-base text-plum" data-i18n="hl4Title">ಪ್ರಮಾಣೀಕೃತ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ</h3>
+                  <p class="text-xs text-charcoal/70" data-i18n="hl4Sub">3 ತಿಂಗಳ ಕೋರ್ಸ್ • ಪ್ರಮಾಣಪತ್ರ ಲಭ್ಯ</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Services Section -->
+  <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+      <p class="text-roseDeep font-bold text-xs sm:text-sm uppercase tracking-widest mb-2" data-i18n="srvEyebrow">ನಮ್ಮ ಸೇವೆಗಳು</p>
+      <h2 class="font-display text-2xl sm:text-4xl font-bold text-plum mb-3" data-i18n="srvTitle">
+        ಮಹಿಳೆಯರು & ಮಕ್ಕಳಿಗಾಗಿ ವಿಶೇಷ ಸೌಂದರ್ಯ ಸೇವೆಗಳು
+      </h2>
+      <p class="text-charcoal/70 text-sm sm:text-base" data-i18n="srvSubtitle">
+        ನಿಮ್ಮ ಪ್ರತಿಯೊಂದು ವಿಶೇಷ ಸಂದರ್ಭವನ್ನು ಇನ್ನಷ್ಟು ಸುಂದರಗೊಳಿಸಲು ಗುಣಮಟ್ಟದ ಸೇವೆಗಳು.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Service 1 -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-blushCream text-plum flex items-center justify-center mb-5 border border-blushBorder">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 18h18M4 18l2-10 6 4 6-4 2 10H4z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-xl text-plum mb-2" data-i18n="s1Title">ವಧುವಿನ ಮತ್ತು ಪಾರ್ಟಿ ಮೇಕಪ್</h3>
+          <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed mb-5" data-i18n="s1Desc">
+            ಮದುವೆ, ನಿಶ್ಚಿತಾರ್ಥ, ಸೀಮಂತ ಮತ್ತು ಪಾರ್ಟಿಗಳಿಗಾಗಿ ದೀರ್ಘಕಾಲ ಬಾಳಿಕೆ ಬರುವ ಎಲಿಗಂಟ್ ಬ್ರೈಡಲ್ ಮೇಕಪ್ ಮತ್ತು ಜ್ಯುವೆಲ್ಲರಿ ಸೆಟ್ಟಿಂಗ್.
+          </p>
+        </div>
+        <a data-service-wa="bridal" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-5 py-2.5 rounded-xl text-sm transition w-full sm:w-fit">
+          <span data-i18n="quickBookBtn">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</span>
+          <span>→</span>
+        </a>
+      </article>
+
+      <!-- Service 2 -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-blushCream text-plum flex items-center justify-center mb-5 border border-blushBorder">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3a3 3 0 00-3 3c0 1.4.9 2.6 2.2 2.9-.4 1.3-.9 2.7-.2 4 .7 1.3.7 2.8 0 4.1-.4.8-.6 1.7-.4 2.6.2.9 1.4 1.4 1.4 1.4s1.2-.5 1.4-1.4c.2-.9 0-1.8-.4-2.6-.7-1.3-.7-2.8 0-4.1.7-1.3.2-2.7-.2-4A3 3 0 0015 6a3 3 0 00-3-3z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-xl text-plum mb-2" data-i18n="s2Title">ಸಾಂಪ್ರದಾಯಿಕ ಹೂವಿನ ಜಡೆ ಮತ್ತು ಹೇರ್‌ಸ್ಟೈಲ್</h3>
+          <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed mb-5" data-i18n="s2Desc">
+            ಮಲ್ಲಿಗೆ, ಸೇವಂತಿಗೆ ಮತ್ತು ಗುಲಾಬಿ ಹೂವುಗಳ ಆಕರ್ಷಕ ಹೂವಿನ ಜಡೆ (Hoovina Jade), ಚಿನ್ನದ ಜಡೆ ಬಿಲ್ಲೆ ಅಲಂಕಾರ, ಕರ್ಲ್ಸ್ ಮತ್ತು ಪಾರ್ಟಿ ಹೇರ್‌ಸ್ಟೈಲ್‌ಗಳು.
+          </p>
+        </div>
+        <a data-service-wa="floral" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-5 py-2.5 rounded-xl text-sm transition w-full sm:w-fit">
+          <span data-i18n="quickBookBtn">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</span>
+          <span>→</span>
+        </a>
+      </article>
+
+      <!-- Service 3 -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-blushCream text-plum flex items-center justify-center mb-5 border border-blushBorder">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-xl text-plum mb-2" data-i18n="s3Title">ಸೀರೆ ಪ್ರೀ-ಪ್ಲೀಟಿಂಗ್ ಮತ್ತು ಬಾಕ್ಸ್ ಫೋಲ್ಡಿಂಗ್</h3>
+          <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed mb-5" data-i18n="s3Desc">
+            ಅಚ್ಚುಕಟ್ಟಾದ ಹಾಗೂ ಪರಿಪೂರ್ಣ ಪ್ಲೀಟ್ಸ್ — ನಿಮ್ಮ ಅಮೂಲ್ಯ ಸಮಯವನ್ನು ಉಳಿಸುತ್ತದೆ, ಉಡಲು ತುಂಬಾ ಸುಲಭ ಮತ್ತು ಪ್ರಯಾಣಕ್ಕೆ ಅತ್ಯಂತ ಅನುಕೂಲಕರ.
+          </p>
+        </div>
+        <a data-service-wa="prepleating" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-5 py-2.5 rounded-xl text-sm transition w-full sm:w-fit">
+          <span data-i18n="quickBookBtn">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</span>
+          <span>→</span>
+        </a>
+      </article>
+
+      <!-- Service 4 -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-blushCream text-plum flex items-center justify-center mb-5 border border-blushBorder">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-xl text-plum mb-2" data-i18n="s4Title">ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಸಲೂನ್ ಸೇವೆಗಳು</h3>
+          <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed mb-5" data-i18n="s4Desc">
+            ಮಕ್ಕಳಿಗಾಗಿ ಮೃದು ಮತ್ತು ಆರಾಮದಾಯಕ ಹೇರ್‌ಕಟ್, ಹಾಗೆಯೇ ಮಹಿಳೆಯರಿಗಾಗಿ ಥ್ರೆಡಿಂಗ್, ವ್ಯಾಕ್ಸಿಂಗ್, ಫೇಶಿಯಲ್, ಕ್ಲೀನ್-ಅಪ್, ಮ್ಯಾನಿಕ್ಯೂರ್ ಮತ್ತು ಪೆಡಿಕ್ಯೂರ್.
+          </p>
+        </div>
+        <a data-service-wa="salon" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-5 py-2.5 rounded-xl text-sm transition w-full sm:w-fit">
+          <span data-i18n="quickBookBtn">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</span>
+          <span>→</span>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. Featured Academy Section -->
+  <section id="academy" class="academy-bg text-white py-14 sm:py-20 relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-goldAccent/15 blur-3xl pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Left Info -->
+        <div class="lg:col-span-7">
+          <span class="inline-flex items-center gap-2 bg-goldAccent/20 border border-goldAccent/40 text-goldAccent text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full mb-4" data-i18n="acadPill">
+            ಸ್ನೇಹ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ • ಕೊಪ್ಪಳ
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold leading-snug mb-3" data-i18n="acadTitle">
+            3 ತಿಂಗಳ ಬೇಸಿಕ್ ನಿಂದ ಅಡ್ವಾನ್ಸ್ಡ್ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್
+          </h2>
+          <p class="text-blushBorder text-sm sm:text-base mb-6 leading-relaxed" data-i18n="acadDesc">
+            ಇಂದು ಕಲಿಯಿರಿ, ನಾಳೆ ಬೆಳಗಿ! ಅನುಭವಿ ತರಬೇತುದಾರರಿಂದ 100% ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ ಪಡೆದು ನಿಮ್ಮ ಸ್ವಂತ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಮಿಸಿಕೊಳ್ಳಿ.
+          </p>
+
+          <!-- Highlight Badges -->
+          <div class="flex flex-wrap gap-2 mb-6 text-xs font-semibold">
+            <span class="bg-white/10 border border-white/20 px-3 py-1.5 rounded-full" data-i18n="ab1">★ 10+ ವರ್ಷಗಳ ಅನುಭವ</span>
+            <span class="bg-white/10 border border-white/20 px-3 py-1.5 rounded-full" data-i18n="ab2">ಪ್ರಮಾಣೀಕೃತ ತರಬೇತುದಾರರು</span>
+            <span class="bg-white/10 border border-white/20 px-3 py-1.5 rounded-full" data-i18n="ab3">100% ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ</span>
+            <span class="bg-white/10 border border-white/20 px-3 py-1.5 rounded-full" data-i18n="ab4">ವೈಯಕ್ತಿಕ ಗಮನ</span>
+            <span class="bg-goldAccent/20 border border-goldAccent/40 text-goldAccent px-3 py-1.5 rounded-full" data-i18n="ab5">ಸೀಮಿತ ಸೀಟುಗಳು</span>
+            <span class="bg-goldAccent/20 border border-goldAccent/40 text-goldAccent px-3 py-1.5 rounded-full" data-i18n="ab6">ಪ್ರಮಾಣಪತ್ರ ಲಭ್ಯ</span>
+          </div>
+
+          <!-- 8 Course Modules -->
+          <p class="text-xs uppercase tracking-wider text-goldAccent font-bold mb-3" data-i18n="acadModTitle">ಕೋರ್ಸ್ ವಿಷಯಗಳು (8 ಮಾಡ್ಯೂಲ್‌ಗಳು):</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-8 text-xs sm:text-sm font-medium">
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod1">ಹೇರ್ ಕಟ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod2">ಥ್ರೆಡಿಂಗ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod3">ವ್ಯಾಕ್ಸಿಂಗ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod4">ಫೇಶಿಯಲ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod5">ಬ್ಲೀಚ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod6">ಕ್ಲೀನ್ ಅಪ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod7">ಮ್ಯಾನಿಕ್ಯೂರ್ & ಪೆಡಿಕ್ಯೂರ್</div>
+            <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2.5 text-center" data-i18n="mod8">ಮೇಕಪ್</div>
+          </div>
+
+          <a id="academy-wa-btn" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-waGreen hover:bg-waGreenDark text-white font-bold px-7 py-3.5 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 active:scale-95 text-sm sm:text-base">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+            </svg>
+            <span data-i18n="acadCta">ಕೋರ್ಸ್ ವಿವರಗಳಿಗಾಗಿ WhatsApp ಮಾಡಿ</span>
+          </a>
+        </div>
+
+        <!-- Right Batch Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-charcoal rounded-3xl p-6 sm:p-8 shadow-2xl border border-blushBorder space-y-4">
+            <div class="text-center border-b border-blushBorder pb-4">
+              <p class="text-xs font-bold uppercase tracking-widest text-roseDeep mb-1" data-i18n="acadTimeLbl">ಬ್ಯಾಚ್ ಸಮಯ</p>
+              <p class="text-2xl font-extrabold text-plum" data-i18n="acadTimeVal">10:00 AM – 2:00 PM</p>
+            </div>
+            <div class="bg-blushCream rounded-2xl p-4 border border-blushBorder text-center">
+              <p class="text-xs font-bold uppercase tracking-wider text-roseDeep mb-1" data-i18n="acadVenueLbl">ಅಕಾಡೆಮಿ ಸ್ಥಳ</p>
+              <p class="text-sm font-bold text-plum leading-relaxed" data-i18n="acadVenueVal">ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಸ್ಕೂಲ್ ರೋಡ್ (ಕ್ಲಬ್), ಕೊಪ್ಪಳ - 583231</p>
+            </div>
+            <div class="bg-blushCream rounded-2xl p-4 border border-blushBorder text-center">
+              <p class="text-xs font-bold uppercase tracking-wider text-roseDeep mb-1" data-i18n="acadCertLbl">ಪ್ರಮಾಣಪತ್ರ</p>
+              <p class="text-sm font-semibold text-charcoal/85" data-i18n="acadCertVal">ಕೋರ್ಸ್ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ ಪ್ರಮಾಣಪತ್ರ ನೀಡಲಾಗುತ್ತದೆ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Photo Gallery Section -->
+  <section id="gallery" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+      <p class="text-roseDeep font-bold text-xs sm:text-sm uppercase tracking-widest mb-2" data-i18n="galEyebrow">ನಮ್ಮ ಕೆಲಸದ ನೋಟ</p>
+      <h2 class="font-display text-2xl sm:text-4xl font-bold text-plum mb-3" data-i18n="galTitle">ಫೋಟೋ ಗ್ಯಾಲರಿ</h2>
+      <p class="text-charcoal/70 text-sm sm:text-base" data-i18n="galSubtitle">
+        ಫೋಟೋವನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ. (ನಿಮ್ಮ ಅಸಲಿ ಫೋಟೋಗಳನ್ನು ಇದೇ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಇರಿಸಿದರೆ ಅವು ತಾನಾಗಿಯೇ ಕಾಣಿಸುತ್ತವೆ!)
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Card 1 -->
+      <figure onclick="openLightbox('gallery-bridal-1.jpg', 'galCap1')" class="cursor-pointer relative rounded-3xl overflow-hidden shadow-sm border border-blushBorder aspect-[4/3] fallback-grad-1 group">
+        <img src="gallery-bridal-1.jpg" alt="Bridal Makeup & Jewelry Styling"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+        <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-plum">
+          <svg class="w-9 h-9 mb-2 opacity-80" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <p class="font-bold text-sm" data-i18n="galCap1">ವಧುವಿನ ಮೇಕಪ್ & ಆಭರಣ ಅಲಂಕಾರ</p>
+          <span class="mt-2 text-[11px] font-mono bg-white/70 px-2.5 py-0.5 rounded-full">gallery-bridal-1.jpg</span>
+        </div>
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-plum/85 via-plum/35 to-transparent px-4 py-3 text-white text-sm font-semibold" data-i18n="galCap1">
+          ವಧುವಿನ ಮೇಕಪ್ & ಆಭರಣ ಅಲಂಕಾರ
+        </figcaption>
+      </figure>
+
+      <!-- Card 2 -->
+      <figure onclick="openLightbox('gallery-floral-1.jpg', 'galCap2')" class="cursor-pointer relative rounded-3xl overflow-hidden shadow-sm border border-blushBorder aspect-[4/3] fallback-grad-2 group">
+        <img src="gallery-floral-1.jpg" alt="Pink Floral & Baby's Breath Braid"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+        <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-white">
+          <svg class="w-9 h-9 mb-2 opacity-90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <p class="font-bold text-sm" data-i18n="galCap2">ಪಿಂಕ್ ಹೂವು & ಜಡೆ ಅಲಂಕಾರ</p>
+          <span class="mt-2 text-[11px] font-mono bg-plum/50 px-2.5 py-0.5 rounded-full">gallery-floral-1.jpg</span>
+        </div>
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-plum/85 via-plum/35 to-transparent px-4 py-3 text-white text-sm font-semibold" data-i18n="galCap2">
+          ಪಿಂಕ್ ಹೂವು & ಜಡೆ ಅಲಂಕಾರ
+        </figcaption>
+      </figure>
+
+      <!-- Card 3 -->
+      <figure onclick="openLightbox('gallery-braid-gold.jpg', 'galCap3')" class="cursor-pointer relative rounded-3xl overflow-hidden shadow-sm border border-blushBorder aspect-[4/3] fallback-grad-3 group">
+        <img src="gallery-braid-gold.jpg" alt="Traditional Jasmine & Gold Jada Braid"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+        <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-plum">
+          <svg class="w-9 h-9 mb-2 opacity-80" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <p class="font-bold text-sm" data-i18n="galCap3">ಮಲ್ಲಿಗೆ & ಚಿನ್ನದ ಜಡೆ ಬಿಲ್ಲೆ</p>
+          <span class="mt-2 text-[11px] font-mono bg-white/70 px-2.5 py-0.5 rounded-full">gallery-braid-gold.jpg</span>
+        </div>
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-plum/85 via-plum/35 to-transparent px-4 py-3 text-white text-sm font-semibold" data-i18n="galCap3">
+          ಮಲ್ಲಿಗೆ & ಚಿನ್ನದ ಜಡೆ ಬಿಲ್ಲೆ
+        </figcaption>
+      </figure>
+
+      <!-- Card 4 -->
+      <figure onclick="openLightbox('gallery-braid-rose.jpg', 'galCap4')" class="cursor-pointer relative rounded-3xl overflow-hidden shadow-sm border border-blushBorder aspect-[4/3] fallback-grad-4 group">
+        <img src="gallery-braid-rose.jpg" alt="Rose & Baby's Breath Bridal Braid"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+        <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-white">
+          <svg class="w-9 h-9 mb-2 opacity-90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <p class="font-bold text-sm" data-i18n="galCap4">ಗುಲಾಬಿ & ವಧುವಿನ ಜಡೆ</p>
+          <span class="mt-2 text-[11px] font-mono bg-plum/50 px-2.5 py-0.5 rounded-full">gallery-braid-rose.jpg</span>
+        </div>
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-plum/85 via-plum/35 to-transparent px-4 py-3 text-white text-sm font-semibold" data-i18n="galCap4">
+          ಗುಲಾಬಿ & ವಧುವಿನ ಜಡೆ
+        </figcaption>
+      </figure>
+
+      <!-- Card 5 (Spans 2 columns on tablet/desktop) -->
+      <figure onclick="openLightbox('gallery-academy.jpg', 'galCap5')" class="cursor-pointer relative rounded-3xl overflow-hidden shadow-sm border border-blushBorder aspect-[4/3] sm:col-span-2 fallback-grad-5 group">
+        <img src="gallery-academy.jpg" alt="3-Month Beautician Course Flyer"
+             class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+        <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-white">
+          <svg class="w-10 h-10 mb-2 opacity-90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+          </svg>
+          <p class="font-bold text-base" data-i18n="galCap5">3 ತಿಂಗಳ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್ ಪೋಸ್ಟರ್</p>
+          <span class="mt-2 text-xs font-mono bg-plum/60 px-3 py-1 rounded-full">gallery-academy.jpg</span>
+        </div>
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-plum/85 via-plum/35 to-transparent px-4 py-3 text-white text-sm font-semibold" data-i18n="galCap5">
+          3 ತಿಂಗಳ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್ ಪೋಸ್ಟರ್
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6. Dual Locations & Contact Section -->
+  <section id="contact" class="bg-white border-t border-blushBorder py-14 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+        <p class="text-roseDeep font-bold text-xs sm:text-sm uppercase tracking-widest mb-2" data-i18n="locEyebrow">ಸಂಪರ್ಕಿಸಿ</p>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-plum mb-3" data-i18n="locTitle">ನಮ್ಮ ಎರಡು ಕೇಂದ್ರಗಳು</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <!-- Kuknoor Salon Card -->
+        <div class="bg-blushCream rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-plum text-white text-xs font-bold px-3 py-1 rounded-full mb-4" data-i18n="kukBadge">ಸಲೂನ್ ಕೇಂದ್ರ</span>
+            <h3 class="font-bold text-xl text-plum mb-2" data-i18n="kukTitle">ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ (ಕುಕನೂರು)</h3>
+            <p class="text-sm text-charcoal/80 leading-relaxed mb-3" data-i18n="kukAddress">ಸಂಜಯ ನಗರ, ಕುಕನೂರು, ಕರ್ನಾಟಕ 583232</p>
+            <p class="text-xs sm:text-sm font-semibold text-emerald-700 mb-5" data-i18n="kukHours">ಬೆಳಿಗ್ಗೆ 10:00 ರಿಂದ ತೆರೆದಿರುತ್ತದೆ (ಗುರುವಾರದಿಂದ / ಪ್ರತಿದಿನ)</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Sneha+beauty+Center+and+Acedmic+Sanjay+nagar+Kuknoor+Karnataka+583232"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-plum hover:bg-plumDark text-white font-bold px-5 py-3 rounded-xl text-sm transition w-full sm:w-fit">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span data-i18n="kukMapBtn">Google Maps ದಾರಿ ತೋರಿಸಿ</span>
+          </a>
+        </div>
+
+        <!-- Koppal Academy Card -->
+        <div class="bg-blushCream rounded-3xl p-6 sm:p-8 border border-blushBorder shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-roseDeep text-white text-xs font-bold px-3 py-1 rounded-full mb-4" data-i18n="kopBadge">ಅಕಾಡೆಮಿ ಕೇಂದ್ರ</span>
+            <h3 class="font-bold text-xl text-plum mb-2" data-i18n="kopTitle">ಸ್ನೇಹ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ (ಕೊಪ್ಪಳ)</h3>
+            <p class="text-sm text-charcoal/80 leading-relaxed mb-3" data-i18n="kopAddress">ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಸ್ಕೂಲ್ ರೋಡ್ (ಕ್ಲಬ್), ಕೊಪ್ಪಳ - 583231</p>
+            <p class="text-xs sm:text-sm font-semibold text-plum mb-5" data-i18n="kopHours">ಬ್ಯಾಚ್ ಸಮಯ: ಬೆಳಿಗ್ಗೆ 10:00 – ಮಧ್ಯಾಹ್ನ 2:00</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Swami+Vivekananda+School+Road+Club+Koppal+583231"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-plum hover:bg-plumDark text-white font-bold px-5 py-3 rounded-xl text-sm transition w-full sm:w-fit">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span data-i18n="kopMapBtn">Google Maps ದಾರಿ ತೋರಿಸಿ</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Phone Contact Bar -->
+      <div class="bg-plum text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="text-center sm:text-left">
+          <p class="text-goldAccent text-xs font-bold uppercase tracking-widest mb-1" data-i18n="callTitle">ನೇರವಾಗಿ ಕರೆ ಮಾಡಿ</p>
+          <p class="text-sm text-white/85" data-i18n="callSub">ಬುಕಿಂಗ್ ಮತ್ತು ಅಕಾಡೆಮಿ ವಿಚಾರಣೆಗಾಗಿ</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+          <a href="tel:+918088479679"
+             class="inline-flex items-center justify-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-5 py-3 rounded-2xl text-sm transition">
+            <span>📞</span>
+            <span>+91 80884 79679</span>
+          </a>
+          <a href="tel:08431891289"
+             class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold px-5 py-3 rounded-2xl text-sm transition">
+            <span>☎</span>
+            <span>084318 91289</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Clean Footer -->
+  <footer class="bg-plumDark text-white/80 py-10 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-bold text-white text-base sm:text-lg" data-i18n="footerTitle">ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ</p>
+        <p class="text-xs sm:text-sm text-white/65 mt-1" data-i18n="footerSub">ಕುಕನೂರು (ಸಲೂನ್) • ಕೊಪ್ಪಳ (ಅಕಾಡೆಮಿ)</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-xs sm:text-sm font-medium">
+        <a href="#services" class="hover:text-goldAccent transition" data-i18n="navServices">ಸೇವೆಗಳು</a>
+        <a href="#academy" class="hover:text-goldAccent transition" data-i18n="navAcademy">ಅಕಾಡೆಮಿ</a>
+        <a href="#gallery" class="hover:text-goldAccent transition" data-i18n="navGallery">ಗ್ಯಾಲರಿ</a>
+        <a href="#contact" class="hover:text-goldAccent transition" data-i18n="navContact">ಸಂಪರ್ಕ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. Floating WhatsApp Button -->
+  <a id="floating-wa-btn" href="https://wa.me/918088479679" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="wa-float fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-waGreen hover:bg-waGreenDark text-white font-bold px-4 py-3.5 rounded-full shadow-2xl transition">
+    <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm" data-i18n="floatWa">WhatsApp</span>
+  </a>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" onclick="closeLightbox()" class="hidden fixed inset-0 z-50 bg-plumDark/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="relative max-w-3xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
+      <button onclick="closeLightbox()" aria-label="Close"
+              class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-plum text-white flex items-center justify-center font-bold hover:bg-plumDark transition">
+        ✕
+      </button>
+      <img id="lightbox-img" src="" alt="Preview" class="w-full max-h-[70vh] object-contain bg-blushCream"
+           onerror="this.classList.add('hidden'); document.getElementById('lightbox-fallback').classList.remove('hidden');" />
+      <div id="lightbox-fallback" class="hidden py-20 px-6 text-center bg-blushCream text-plum">
+        <p class="font-bold text-base mb-1" data-i18n="lbMissing">ಈ ಫೋಟೋ ಫೈಲ್ ಇನ್ನೂ ಸೇರಿಸಲಾಗಿಲ್ಲ</p>
+        <p id="lightbox-filename" class="text-xs font-mono text-roseDeep"></p>
+      </div>
+      <div class="p-4 text-center font-bold text-plum text-sm sm:text-base" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Bilingual Dictionary & Interactive Scripts -->
+  <script>
+    const WA_PHONE = "918088479679";
+    let currentLang = "kn";
+
+    const i18n = {
+      kn: {
+        brandName: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್",
+        brandTag: "ಮತ್ತು ಅಕಾಡೆಮಿ • ಕುಕನೂರು & ಕೊಪ್ಪಳ",
+        navServices: "ಸೇವೆಗಳು",
+        navAcademy: "ಅಕಾಡೆಮಿ",
+        navGallery: "ಗ್ಯಾಲರಿ",
+        navContact: "ಸಂಪರ್ಕ",
+        headerWa: "WhatsApp",
+        heroRating: "Google ರೇಟಿಂಗ್ (16 ವಿಮರ್ಶೆಗಳು)",
+        heroTitle: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ",
+        heroSubtitle: "ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಸೌಂದರ್ಯ ಸಲೂನ್ • ವಧುವಿನ ಮೇಕಪ್ • ಸೀರೆ ಪ್ರೀ-ಪ್ಲೀಟಿಂಗ್",
+        heroDesc: "ಕುಕನೂರಿನ ಸಂಜಯ ನಗರದಲ್ಲಿ ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ ಸೌಂದರ್ಯ ಕೇಂದ್ರ. ವಧುವಿನ ವಿಶೇಷ ಮೇಕಪ್, ಸಾಂಪ್ರದಾಯಿಕ ಹೂವಿನ ಜಡೆ, ಮಕ್ಕಳ ಹೇರ್‌ಕಟ್ ಮತ್ತು ಕೊಪ್ಪಳದಲ್ಲಿ 3 ತಿಂಗಳ ಪ್ರಮಾಣೀಕೃತ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್.",
+        heroPrimaryCta: "WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ",
+        heroSecondaryCta: "ಸೇವೆಗಳನ್ನು ನೋಡಿ",
+        cardPill: "ನಮ್ಮ ವಿಶೇಷತೆಗಳು",
+        cardOpen: "ಬೆ. 10:00 ರಿಂದ",
+        hl1Title: "10+ ವರ್ಷಗಳ ಅನುಭವ",
+        hl1Sub: "ವೃತ್ತಿಪರ & ನುರಿತ ಬ್ಯೂಟಿಷಿಯನ್",
+        hl2Title: "ಮಹಿಳೆಯರು & ಮಕ್ಕಳಿಗಾಗಿ",
+        hl2Sub: "ಆರಾಮದಾಯಕ ಮತ್ತು ಸುರಕ್ಷಿತ ವಾತಾವರಣ",
+        hl3Title: "ವಧುವಿನ & ಹೂವಿನ ಹೇರ್‌ಸ್ಟೈಲ್",
+        hl3Sub: "ಸಾಂಪ್ರದಾಯಿಕ ಜಡೆ & ಬ್ರೈಡಲ್ ಮೇಕಪ್",
+        hl4Title: "ಪ್ರಮಾಣೀಕೃತ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ",
+        hl4Sub: "3 ತಿಂಗಳ ಕೋರ್ಸ್ • ಪ್ರಮಾಣಪತ್ರ ಲಭ್ಯ",
+        srvEyebrow: "ನಮ್ಮ ಸೇವೆಗಳು",
+        srvTitle: "ಮಹಿಳೆಯರು & ಮಕ್ಕಳಿಗಾಗಿ ವಿಶೇಷ ಸೌಂದರ್ಯ ಸೇವೆಗಳು",
+        srvSubtitle: "ನಿಮ್ಮ ಪ್ರತಿಯೊಂದು ವಿಶೇಷ ಸಂದರ್ಭವನ್ನು ಇನ್ನಷ್ಟು ಸುಂದರಗೊಳಿಸಲು ಗುಣಮಟ್ಟದ ಸೇವೆಗಳು.",
+        s1Title: "ವಧುವಿನ ಮತ್ತು ಪಾರ್ಟಿ ಮೇಕಪ್",
+        s1Desc: "ಮದುವೆ, ನಿಶ್ಚಿತಾರ್ಥ, ಸೀಮಂತ ಮತ್ತು ಪಾರ್ಟಿಗಳಿಗಾಗಿ ದೀರ್ಘಕಾಲ ಬಾಳಿಕೆ ಬರುವ ಎಲಿಗಂಟ್ ಬ್ರೈಡಲ್ ಮೇಕಪ್ ಮತ್ತು ಜ್ಯುವೆಲ್ಲರಿ ಸೆಟ್ಟಿಂಗ್.",
+        s2Title: "ಸಾಂಪ್ರದಾಯಿಕ ಹೂವಿನ ಜಡೆ ಮತ್ತು ಹೇರ್‌ಸ್ಟೈಲ್",
+        s2Desc: "ಮಲ್ಲಿಗೆ, ಸೇವಂತಿಗೆ ಮತ್ತು ಗುಲಾಬಿ ಹೂವುಗಳ ಆಕರ್ಷಕ ಹೂವಿನ ಜಡೆ (Hoovina Jade), ಚಿನ್ನದ ಜಡೆ ಬಿಲ್ಲೆ ಅಲಂಕಾರ, ಕರ್ಲ್ಸ್ ಮತ್ತು ಪಾರ್ಟಿ ಹೇರ್‌ಸ್ಟೈಲ್‌ಗಳು.",
+        s3Title: "ಸೀರೆ ಪ್ರೀ-ಪ್ಲೀಟಿಂಗ್ ಮತ್ತು ಬಾಕ್ಸ್ ಫೋಲ್ಡಿಂಗ್",
+        s3Desc: "ಅಚ್ಚುಕಟ್ಟಾದ ಹಾಗೂ ಪರಿಪೂರ್ಣ ಪ್ಲೀಟ್ಸ್ — ನಿಮ್ಮ ಅಮೂಲ್ಯ ಸಮಯವನ್ನು ಉಳಿಸುತ್ತದೆ, ಉಡಲು ತುಂಬಾ ಸುಲಭ ಮತ್ತು ಪ್ರಯಾಣಕ್ಕೆ ಅತ್ಯಂತ ಅನುಕೂಲಕರ.",
+        s4Title: "ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಸಲೂನ್ ಸೇವೆಗಳು",
+        s4Desc: "ಮಕ್ಕಳಿಗಾಗಿ ಮೃದು ಮತ್ತು ಆರಾಮದಾಯಕ ಹೇರ್‌ಕಟ್, ಹಾಗೆಯೇ ಮಹಿಳೆಯರಿಗಾಗಿ ಥ್ರೆಡಿಂಗ್, ವ್ಯಾಕ್ಸಿಂಗ್, ಫೇಶಿಯಲ್, ಕ್ಲೀನ್-ಅಪ್, ಮ್ಯಾನಿಕ್ಯೂರ್ ಮತ್ತು ಪೆಡಿಕ್ಯೂರ್.",
+        quickBookBtn: "WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ",
+        acadPill: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ • ಕೊಪ್ಪಳ",
+        acadTitle: "3 ತಿಂಗಳ ಬೇಸಿಕ್ ನಿಂದ ಅಡ್ವಾನ್ಸ್ಡ್ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್",
+        acadDesc: "ಇಂದು ಕಲಿಯಿರಿ, ನಾಳೆ ಬೆಳಗಿ! ಅನುಭವಿ ತರಬೇತುದಾರರಿಂದ 100% ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ ಪಡೆದು ನಿಮ್ಮ ಸ್ವಂತ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಮಿಸಿಕೊಳ್ಳಿ.",
+        ab1: "★ 10+ ವರ್ಷಗಳ ಅನುಭವ",
+        ab2: "ಪ್ರಮಾಣೀಕೃತ ತರಬೇತುದಾರರು",
+        ab3: "100% ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ",
+        ab4: "ವೈಯಕ್ತಿಕ ಗಮನ",
+        ab5: "ಸೀಮಿತ ಸೀಟುಗಳು",
+        ab6: "ಪ್ರಮಾಣಪತ್ರ ಲಭ್ಯ",
+        acadModTitle: "ಕೋರ್ಸ್ ವಿಷಯಗಳು (8 ಮಾಡ್ಯೂಲ್‌ಗಳು):",
+        mod1: "ಹೇರ್ ಕಟ್",
+        mod2: "ಥ್ರೆಡಿಂಗ್",
+        mod3: "ವ್ಯಾಕ್ಸಿಂಗ್",
+        mod4: "ಫೇಶಿಯಲ್",
+        mod5: "ಬ್ಲೀಚ್",
+        mod6: "ಕ್ಲೀನ್ ಅಪ್",
+        mod7: "ಮ್ಯಾನಿಕ್ಯೂರ್ & ಪೆಡಿಕ್ಯೂರ್",
+        mod8: "ಮೇಕಪ್",
+        acadCta: "ಕೋರ್ಸ್ ವಿವರಗಳಿಗಾಗಿ WhatsApp ಮಾಡಿ",
+        acadTimeLbl: "ಬ್ಯಾಚ್ ಸಮಯ",
+        acadTimeVal: "10:00 AM – 2:00 PM",
+        acadVenueLbl: "ಅಕಾಡೆಮಿ ಸ್ಥಳ",
+        acadVenueVal: "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಸ್ಕೂಲ್ ರೋಡ್ (ಕ್ಲಬ್), ಕೊಪ್ಪಳ - 583231",
+        acadCertLbl: "ಪ್ರಮಾಣಪತ್ರ",
+        acadCertVal: "ಕೋರ್ಸ್ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ ಪ್ರಮಾಣಪತ್ರ ನೀಡಲಾಗುತ್ತದೆ",
+        galEyebrow: "ನಮ್ಮ ಕೆಲಸದ ನೋಟ",
+        galTitle: "ಫೋಟೋ ಗ್ಯಾಲರಿ",
+        galSubtitle: "ಫೋಟೋವನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ. (ನಿಮ್ಮ ಅಸಲಿ ಫೋಟೋಗಳನ್ನು ಇದೇ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಇರಿಸಿದರೆ ಅವು ತಾನಾಗಿಯೇ ಕಾಣಿಸುತ್ತವೆ!)",
+        galCap1: "ವಧುವಿನ ಮೇಕಪ್ & ಆಭರಣ ಅಲಂಕಾರ",
+        galCap2: "ಪಿಂಕ್ ಹೂವು & ಜಡೆ ಅಲಂಕಾರ",
+        galCap3: "ಮಲ್ಲಿಗೆ & ಚಿನ್ನದ ಜಡೆ ಬಿಲ್ಲೆ",
+        galCap4: "ಗುಲಾಬಿ & ವಧುವಿನ ಜಡೆ",
+        galCap5: "3 ತಿಂಗಳ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್ ಪೋಸ್ಟರ್",
+        locEyebrow: "ಸಂಪರ್ಕಿಸಿ",
+        locTitle: "ನಮ್ಮ ಎರಡು ಕೇಂದ್ರಗಳು",
+        kukBadge: "ಸಲೂನ್ ಕೇಂದ್ರ",
+        kukTitle: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ (ಕುಕನೂರು)",
+        kukAddress: "ಸಂಜಯ ನಗರ, ಕುಕನೂರು, ಕರ್ನಾಟಕ 583232",
+        kukHours: "ಬೆಳಿಗ್ಗೆ 10:00 ರಿಂದ ತೆರೆದಿರುತ್ತದೆ (ಗುರುವಾರದಿಂದ / ಪ್ರತಿದಿನ)",
+        kukMapBtn: "Google Maps ದಾರಿ ತೋರಿಸಿ",
+        kopBadge: "ಅಕಾಡೆಮಿ ಕೇಂದ್ರ",
+        kopTitle: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ (ಕೊಪ್ಪಳ)",
+        kopAddress: "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಸ್ಕೂಲ್ ರೋಡ್ (ಕ್ಲಬ್), ಕೊಪ್ಪಳ - 583231",
+        kopHours: "ಬ್ಯಾಚ್ ಸಮಯ: ಬೆಳಿಗ್ಗೆ 10:00 – ಮಧ್ಯಾಹ್ನ 2:00",
+        kopMapBtn: "Google Maps ದಾರಿ ತೋರಿಸಿ",
+        callTitle: "ನೇರವಾಗಿ ಕರೆ ಮಾಡಿ",
+        callSub: "ಬುಕಿಂಗ್ ಮತ್ತು ಅಕಾಡೆಮಿ ವಿಚಾರಣೆಗಾಗಿ",
+        footerTitle: "ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ",
+        footerSub: "ಕುಕನೂರು (ಸಲೂನ್) • ಕೊಪ್ಪಳ (ಅಕಾಡೆಮಿ)",
+        floatWa: "WhatsApp",
+        lbMissing: "ಈ ಫೋಟೋ ಫೈಲ್ ಇನ್ನೂ ಸೇರಿಸಲಾಗಿಲ್ಲ",
+        waGeneral: "ನಮಸ್ಕಾರ ಸ್ನೇಹ ಬ್ಯೂಟಿ ಸೆಂಟರ್ ಮತ್ತು ಅಕಾಡೆಮಿ 🌸 ನನಗೆ ಸೇವೆಗಳು ಮತ್ತು ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
+        waAcademy: "ನಮಸ್ಕಾರ ಸ್ನೇಹ ಬ್ಯೂಟಿ ಅಕಾಡೆಮಿ 🎓 ನನಗೆ 3 ತಿಂಗಳ ಬ್ಯೂಟಿಷಿಯನ್ ಕೋರ್ಸ್ (ಕೊಪ್ಪಳ) ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
+        waBridal: "ನಮಸ್ಕಾರ 🌸 ನನಗೆ ವಧುವಿನ ಮತ್ತು ಪಾರ್ಟಿ ಮೇಕಪ್ ಬುಕಿಂಗ್ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
+        waFloral: "ನಮಸ್ಕಾರ 🌸 ನನಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಹೂವಿನ ಜಡೆ ಮತ್ತು ಹೇರ್‌ಸ್ಟೈಲ್ ಬುಕಿಂಗ್ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.",
+        waPrepleating: "ನಮಸ್ಕಾರ 🌸 ನನಗೆ ಸೀರೆ ಪ್ರೀ-ಪ್ಲೀಟಿಂಗ್ ಮತ್ತು ಬಾಕ್ಸ್ ಫೋಲ್ಡಿಂಗ್ ಸೇವೆ ಬೇಕು.",
+        waSalon: "ನಮಸ್ಕಾರ 🌸 ನನಗೆ ಮಹಿಳೆಯರು / ಮಕ್ಕಳ ಸಲೂನ್ ಸೇವೆಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು."
+      },
+      en: {
+        brandName: "Sneha Beauty Center",
+        brandTag: "& Academy • Kuknoor & Koppal",
+        navServices: "Services",
+        navAcademy: "Academy",
+        navGallery: "Gallery",
+        navContact: "Contact",
+        headerWa: "WhatsApp",
+        heroRating: "Google Rating (16 Reviews)",
+        heroTitle: "Sneha Beauty Center and Academy",
+        heroSubtitle: "Ladies & Kids Beauty Salon • Bridal Makeup • Saree Pre-Pleating",
+        heroDesc: "Your trusted local beauty studio in Sanjay Nagar, Kuknoor. Book bridal makeup, traditional floral braids, kids haircuts, and join our certified 3-month beautician course in Koppal.",
+        heroPrimaryCta: "Book on WhatsApp",
+        heroSecondaryCta: "Explore Services",
+        cardPill: "Key Highlights",
+        cardOpen: "Opens 10:00 AM",
+        hl1Title: "10+ Years Experience",
+        hl1Sub: "Professional & Skilled Beautician",
+        hl2Title: "Ladies & Kids Friendly",
+        hl2Sub: "Warm, Safe & Comfortable Space",
+        hl3Title: "Bridal & Floral Hairstyles",
+        hl3Sub: "Traditional Braids & Makeup",
+        hl4Title: "Certified Academy",
+        hl4Sub: "3-Month Course • Certificate Provided",
+        srvEyebrow: "Our Services",
+        srvTitle: "Signature Beauty Care for Ladies & Kids",
+        srvSubtitle: "Quality products and personal care to make every occasion feel effortless and special.",
+        s1Title: "Bridal & Party Makeup",
+        s1Desc: "Long-lasting, radiant bridal and party makeup with jewelry setting for weddings, engagements, and celebrations.",
+        s2Title: "Traditional Floral Braids & Hairstyles",
+        s2Desc: "Traditional Hoovina Jade with jasmine, chrysanthemum, and roses, gold jada bille styling, curls, and festive hairdos.",
+        s3Title: "Saree Pre-Pleating & Box Folding",
+        s3Desc: "Neat and crisp pleats that save your time, are easy to drape, and travel-friendly for every function.",
+        s4Title: "Ladies & Kids Salon Care",
+        s4Desc: "Gentle haircuts for kids, plus threading, waxing, facials, clean-up, manicure, and pedicure for women.",
+        quickBookBtn: "Book on WhatsApp",
+        acadPill: "Sneha Beauty Academy • Koppal",
+        acadTitle: "3-Month Basic to Advance Beautician Course",
+        acadDesc: "Learn Today, Shine Tomorrow! Build your skills with 100% hands-on practical training from an experienced certified trainer.",
+        ab1: "★ 10+ Years Experience",
+        ab2: "Certified Trainer",
+        ab3: "100% Hands-on Training",
+        ab4: "Personal Attention",
+        ab5: "Limited Seats",
+        ab6: "Certificate Provided",
+        acadModTitle: "Course Modules (8 Included):",
+        mod1: "Hair Cut",
+        mod2: "Threading",
+        mod3: "Waxing",
+        mod4: "Facial",
+        mod5: "Bleach",
+        mod6: "Clean Up",
+        mod7: "Manicure & Pedicure",
+        mod8: "Makeup",
+        acadCta: "Enquire on WhatsApp",
+        acadTimeLbl: "Batch Timings",
+        acadTimeVal: "10:00 AM – 2:00 PM",
+        acadVenueLbl: "Academy Venue",
+        acadVenueVal: "Swami Vivekananda School Road (Club), Koppal - 583231",
+        acadCertLbl: "Certification",
+        acadCertVal: "Certificate awarded upon successful completion of the course",
+        galEyebrow: "Our Work",
+        galTitle: "Photo Gallery",
+        galSubtitle: "Tap any card to view larger. (Drop your real photo files in the same folder and they load automatically!)",
+        galCap1: "Bridal Makeup & Jewelry Styling",
+        galCap2: "Pink Floral & Baby's Breath Braid",
+        galCap3: "Traditional Jasmine & Gold Jada Braid",
+        galCap4: "Rose & Baby's Breath Bridal Braid",
+        galCap5: "3-Month Beautician Course Flyer",
+        locEyebrow: "Visit Us",
+        locTitle: "Our Two Locations",
+        kukBadge: "Salon Location",
+        kukTitle: "Sneha Beauty Center (Kuknoor)",
+        kukAddress: "Sanjay Nagar, Kuknoor, Karnataka 583232",
+        kukHours: "Opens 10:00 AM (Thu onward / Daily)",
+        kukMapBtn: "Google Maps Directions",
+        kopBadge: "Academy Venue",
+        kopTitle: "Sneha Beauty Academy (Koppal)",
+        kopAddress: "Swami Vivekananda School Road (Club), Koppal - 583231",
+        kopHours: "Batch Timings: 10:00 AM – 2:00 PM",
+        kopMapBtn: "Google Maps Directions",
+        callTitle: "Call Us Directly",
+        callSub: "For salon bookings & academy admissions",
+        footerTitle: "Sneha Beauty Center and Academy",
+        footerSub: "Kuknoor (Salon) • Koppal (Academy)",
+        floatWa: "WhatsApp",
+        lbMissing: "Image file not yet placed in this folder",
+        waGeneral: "Hello Sneha Beauty Center and Academy 🌸 I would like to inquire about your services and book an appointment.",
+        waAcademy: "Hello Sneha Beauty Academy 🎓 I would like to inquire about the 3-Month Basic to Advance Beautician Course in Koppal.",
+        waBridal: "Hello 🌸 I would like to inquire about Bridal & Party Makeup booking.",
+        waFloral: "Hello 🌸 I would like to inquire about Traditional Floral Braids & Hairstyles.",
+        waPrepleating: "Hello 🌸 I would like to inquire about Saree Pre-Pleating & Box Folding.",
+        waSalon: "Hello 🌸 I would like to inquire about Ladies & Kids Salon Care."
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const knBtn = document.getElementById("toggle-kn");
+      const enBtn = document.getElementById("toggle-en");
+      if (lang === "kn") {
+        knBtn.className = "px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-plum text-white shadow";
+        enBtn.className = "px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all text-plum hover:bg-white";
+      } else {
+        enBtn.className = "px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-plum text-white shadow";
+        knBtn.className = "px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all text-plum hover:bg-white";
+      }
+
+      const d = i18n[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (d[key]) el.textContent = d[key];
+      });
+
+      const generalUrl = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(d.waGeneral)}`;
+      const academyUrl = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(d.waAcademy)}`;
+      document.getElementById("header-wa-btn").href = generalUrl;
+      document.getElementById("hero-wa-btn").href = generalUrl;
+      document.getElementById("floating-wa-btn").href = generalUrl;
+      document.getElementById("academy-wa-btn").href = academyUrl;
+
+      const serviceMap = {
+        bridal: d.waBridal,
+        floral: d.waFloral,
+        prepleating: d.waPrepleating,
+        salon: d.waSalon
+      };
+      document.querySelectorAll("[data-service-wa]").forEach((btn) => {
+        const key = btn.getAttribute("data-service-wa");
+        if (serviceMap[key]) {
+          btn.href = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(serviceMap[key])}`;
+        }
+      });
+    }
+
+    function openLightbox(filename, captionKey) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightbox-img");
+      const fb = document.getElementById("lightbox-fallback");
+      const fn = document.getElementById("lightbox-filename");
+      const cap = document.getElementById("lightbox-caption");
+
+      img.classList.remove("hidden");
+      fb.classList.add("hidden");
+      img.src = filename;
+      fn.textContent = filename;
+      cap.textContent = i18n[currentLang][captionKey] || "";
+      lb.classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.add("hidden");
+    }
+
+    setLanguage("kn");
+  </script>
+</body>
+</html>
